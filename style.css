@@ -1,0 +1,389 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f0f6ff;
+    color: #0b192c;
+}
+
+header {
+    width: 100%;
+    height: 84px;
+    opacity: 1;
+    padding: 20px 150px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo i {
+    color: white;
+    background-color: #1d63ff;
+    padding: 10px;
+    border-radius: 12px;
+    transition: 0.6s;
+}
+
+.logo:hover i {
+    transform: rotate(360deg);
+}
+
+.links-box {
+    display: flex;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.links-box h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #4a5c7a;
+    cursor: pointer;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+
+.links-box h3:hover {
+    color: #1d63ff;
+}
+
+.h3 {
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #0b192c;
+}
+
+.h3:hover {
+    color: #1d63ff;
+}
+
+header button {
+    background-color: #1d63ff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header button:hover {
+    background-color: #0044db;
+    transform: translateY(-3px);
+}
+
+header .h33 {
+    background-color: white;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1d63ff;
+    border: 2px solid #1d63ff;
+    padding: 8px 20px;
+    border-radius: 30px;
+}
+
+header .h33:hover {
+    background-color: #1d63ff;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 150px 150px 80px;
+}
+
+.hero-left {
+    width: 50%;
+    animation: up 1s;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1d63ff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 56px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #1d63ff;
+}
+
+.hero-text {
+    font-size: 18px;
+    color: #4a5c7a;
+    margin-bottom: 35px;
+}
+
+.btn1 {
+    background-color: #1d63ff;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 35px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn2 {
+    background-color: white;
+    color: #1d63ff;
+    border: 2px solid #bfdbfe;
+    padding: 14px 28px;
+    border-radius: 35px;
+    font-size: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn1:hover, .btn2:hover {
+    transform: translateY(-4px);
+}
+
+.hero-right {
+    width: 50%;
+    position: relative;
+}
+
+.hero-right img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.float1 {
+    position: absolute;
+    top: 40px;
+    left: -30px;
+    background-color: white;
+    padding: 14px 20px;
+    border-radius: 16px;
+    font-weight: 600;
+    box-shadow: 0 10px 25px rgba(29, 99, 255, 0.12);
+    animation: float 3s infinite;
+}
+
+.float2 {
+    position: absolute;
+    bottom: 40px;
+    right: -20px;
+    background-color: white;
+    padding: 14px 20px;
+    border-radius: 16px;
+    font-weight: 600;
+    box-shadow: 0 10px 25px rgba(29, 99, 255, 0.12);
+    animation: float 3s infinite 1.5s;
+}
+
+.float1 i, .float2 i {
+    color: #1d63ff;
+}
+
+.clock-box {
+    margin: 0 150px;
+    padding: 40px;
+    border-radius: 30px;
+    background-color: #1d63ff;
+    color: white;
+    text-align: center;
+}
+
+.clock-box i {
+    font-size: 30px;
+    animation: spin 4s linear infinite;
+}
+
+.clock-box h2 {
+    font-size: 60px;
+    letter-spacing: 4px;
+}
+
+.features {
+    padding: 90px 150px;
+    text-align: center;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 45px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card1, .card2, .card3 {
+    flex: 1;
+    background-color: white;
+    padding: 35px;
+    border-radius: 22px;
+    transition: 0.4s;
+}
+
+.card1:hover, .card2:hover, .card3:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(29, 99, 255, 0.12);
+}
+
+.card1 i, .card2 i, .card3 i {
+    font-size: 30px;
+    color: #1d63ff;
+    margin-bottom: 15px;
+}
+
+.cards p {
+    color: #4a5c7a;
+}
+
+.events {
+    padding: 90px 150px;
+    background-color: white;
+    text-align: center;
+}
+
+.event-list {
+    display: flex;
+    gap: 30px;
+}
+
+.event {
+    flex: 1;
+    background-color: #f0f6ff;
+    border-radius: 22px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: 0.4s;
+}
+
+.event:hover {
+    transform: translateY(-8px);
+}
+
+.event img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.event p {
+    color: #4a5c7a;
+    margin: 8px 0 18px;
+}
+
+.event button {
+    background-color: #1d63ff;
+    color: white;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.event button:hover {
+    background-color: #0b192c;
+}
+
+footer {
+    background-color: #0b192c;
+    color: #bfdbfe;
+    padding: 30px 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.socials i {
+    color: white;
+    font-size: 20px;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socials i:hover {
+    color: #60a5fa;
+}
+
+@keyframes up {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 900px) {
+    header, .hero, .features, .events, footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .links-box, .h3, .h33 {
+        display: none;
+    }
+    header button {
+        margin-left: auto;
+    }
+    .hero, .cards, .event-list {
+        flex-direction: column;
+    }
+    .hero-left, .hero-right {
+        width: 100%;
+    }
+    h1 {
+        font-size: 36px;
+    }
+    .clock-box {
+        margin: 0 20px;
+    }
+    .clock-box h2 {
+        font-size: 40px;
+    }
+}
